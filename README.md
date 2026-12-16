@@ -1,4 +1,6 @@
 # Jaxon.Peterson programming portfolio
+##term 1 projects
+###group projects
 
 ![calculator](https://github.com/Toster342/programmingportfolio/blob/main/images/calc.png?raw=true)
 
